@@ -1,0 +1,6 @@
+
+schema = 1
+name = "issei-no-game"
+description = "Play the Japanese finger-counting game with Palmimo."
+command = ["issei-no-game", "--dry-run"]
+devices = []
